@@ -1,0 +1,20 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+ArcticStock
+
+# Generated logs
+journal_bord.txt
+*.log
+
+# Temporary files
+*.tmp
+
+# IDE and system files
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
